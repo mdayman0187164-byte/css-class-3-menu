@@ -1,0 +1,74 @@
+*{
+margin: 0;
+padding: o;
+box-sizing: border-box;
+}
+a{
+text-decoration: none;
+}
+bo
+body{
+font-family: Arial, Helvetica, sans-serif;
+}
+
+
+nav{
+text-align: center;
+background-color: rgb(255, 140, 0);
+padding: 20px 0;
+border : 1px solid #000;
+}
+
+nav{
+text-align: center;
+
+}
+nav ul li{
+display: inline;
+margin: 0 10px;
+}
+nav ul li a{
+font-size: 14px;
+font-weight: 600;
+color:black;
+transition: 300ms;
+}
+
+nav ul li:hover  > a{
+color:rgb(229, 224, 199);
+
+}
+nav ul li .submenu {
+position:absolute ;
+border: 1px solid #f1eded;
+border-top: 1px solid #000;
+margin: 20px;
+opacity: 1;
+visibility: hidden;
+} 
+
+nav ul li :hover .submenu{
+opacity:0;
+visibility: visible;
+
+}
+
+
+
+
+nav ul li .submenu li{
+display: block;
+background-color:rgb(216, 212, 212);
+width: 200px;
+text-align:left ;
+}
+
+nav ul li .submenu li a{
+display: block;
+padding: 10px o;
+border: 1px solid #000;
+
+}
+
+
+
